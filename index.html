@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Лаура Дальмайер — двойная жизнь легенды</title>
+<meta name="description" content="Лаура Дальмайер: от олимпийского золота в биатлоне до высочайших вершин альпинизма.">
+<style>
+  :root {
+    --accent: #c8a24a;
+    --dark: #14202b;
+    --light: #f5f2ec;
+    --gray: #5a6b78;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Segoe UI', Georgia, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.7;
+  }
+  /* ---------- HERO ---------- */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(15, 25, 35, .55), rgba(15, 25, 35, .75)),
+                url('images/p0_8.jpeg') center 30% / cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 40px 20px;
+  }
+  .hero-content { max-width: 720px; animation: fadeUp 1.2s ease both; }
+  .hero h1 {
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    letter-spacing: .02em;
+    margin-bottom: 16px;
+    text-shadow: 0 2px 14px rgba(0,0,0,.5);
+  }
+  .hero h1 span { color: var(--accent); }
+  .hero p {
+    font-size: clamp(1rem, 2.4vw, 1.3rem);
+    margin-bottom: 34px;
+    opacity: .92;
+  }
+  .btn {
+    display: inline-block;
+    padding: 14px 38px;
+    background: var(--accent);
+    color: #1a1a1a;
+    text-decoration: none;
+    border-radius: 40px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    transition: transform .25s, box-shadow .25s;
+  }
+  .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(200,162,74,.4);
+  }
+  /* ---------- NAV ---------- */
+  nav {
+    position: sticky;
+    top: 0;
+    background: rgba(20, 32, 43, .95);
+    backdrop-filter: blur(6px);
+    z-index: 100;
+    padding: 14px 20px;
+    text-align: center;
+  }
+  nav a {
+    color: #e8e4da;
+    text-decoration: none;
+    margin: 0 16px;
+    font-size: .95rem;
+    letter-spacing: .05em;
+    transition: color .2s;
+  }
+  nav a:hover { color: var(--accent); }
+  /* ---------- SECTIONS ---------- */
+  section { padding: 90px 20px; }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  h2 {
+    font-size: clamp(1.6rem, 4vw, 2.3rem);
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .divider {
+    width: 70px;
+    height: 3px;
+    background: var(--accent);
+    margin: 0 auto 44px;
+    border-radius: 2px;
+  }
+  section p { margin-bottom: 18px; color: #33414d; }
+  .lead { font-size: 1.12rem; }
+  /* fade-in on scroll */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  /* ---------- CARDS (achievements) ---------- */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 4px 18px rgba(20,32,43,.08);
+    transition: transform .25s, box-shadow .25s;
+  }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 12px 28px rgba(20,32,43,.14); }
+  .card h3 { color: var(--accent); margin-bottom: 10px; font-size: 1.1rem; }
+  .card p { font-size: .97rem; margin: 0; }
+  .card .big { font-size: 1.9rem; font-weight: 700; color: var(--dark); display: block; margin-bottom: 6px; }
+  /* ---------- GALLERY ---------- */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+  }
+  .gallery img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform .3s, box-shadow .3s;
+    display: block;
+  }
+  .gallery img:hover { transform: scale(1.03); box-shadow: 0 14px 30px rgba(20,32,43,.2); }
+  /* ---------- QUOTES ---------- */
+  .quote {
+    background: #fff;
+    border-left: 4px solid var(--accent);
+    padding: 22px 26px;
+    border-radius: 0 12px 12px 0;
+    margin-bottom: 20px;
+    font-style: italic;
+    color: #33414d;
+  }
+  .quote span { display: block; margin-top: 8px; font-style: normal; font-weight: 600; color: var(--dark); }
+  /* ---------- TIMELINE ---------- */
+  .timeline { border-left: 3px solid var(--accent); margin-left: 8px; padding-left: 28px; }
+  .timeline li { list-style: none; margin-bottom: 22px; position: relative; }
+  .timeline li::before {
+    content: '';
+    position: absolute;
+    left: -37px;
+    top: 8px;
+    width: 13px; height: 13px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 3px solid var(--light);
+  }
+  .timeline b { color: var(--dark); }
+  /* ---------- TABLE ---------- */
+  .medals { width: 100%; border-collapse: collapse; margin-top: 30px; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 18px rgba(20,32,43,.08); }
+  .medals th, .medals td { padding: 14px 18px; text-align: left; }
+  .medals th { background: var(--dark); color: #fff; letter-spacing: .04em; }
+  .medals tr:nth-child(even) td { background: #faf8f4; }
+  /* ---------- FOOTER ---------- */
+  footer {
+    background: var(--dark);
+    color: #cfd8df;
+    text-align: center;
+    padding: 50px 20px;
+    font-size: .95rem;
+  }
+  footer b { color: var(--accent); }
+  /* ---------- ANIMATION ---------- */
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <h1>Лаура <span>Дальмайер</span></h1>
+    <p>Двойная жизнь легенды — от биатлонной трассы до высочайших вершин</p>
+    <a class="btn" href="#story">Читать историю</a>
+  </div>
+</header>
+
+<nav>
+  <a href="#story">История</a>
+  <a href="#biathlon">Биатлон</a>
+  <a href="#mountains">Горы</a>
+  <a href="#path">Последний путь</a>
+  <a href="#legacy">Наследие</a>
+</nav>
+
+<section id="story">
+  <div class="wrap reveal">
+    <h2>Когда спорт уходит, а призвание остаётся</h2>
+    <div class="divider"></div>
+    <p class="lead">Лаура Дальмайер — имя, которое в одном человеке совмещает золотую биатлонную карьеру и смелость альпиниста. Если вы слышите о ней только как об олимпийской чемпионке по биатлону, то видите лишь половину истории.</p>
+    <p>Её жизнь — это не просто победа на трассе, а постоянный переход от одного вызова к другому: от биатлонного спринта — к восхождению на вершины выше 6000 метров.</p>
+  </div>
+</section>
+
+<section id="biathlon" style="background:#fff;">
+  <div class="wrap reveal">
+    <h2>Биатлонные награды</h2>
+    <div class="divider"></div>
+    <table class="medals">
+      <tr><th>Турнир</th><th>Результат</th></tr>
+      <tr><td>Олимпийские игры 2018</td><td>золото в спринте, золото в гонке преследования, бронза в индивидуальной гонке</td></tr>
+      <tr><td>Чемпионаты мира</td><td>7 золотых, 3 серебряные, 5 бронзовых медалей</td></tr>
+      <tr><td>Кубок мира, сезон 2016/17</td><td>Большой хрустальный глобус — общий зачёт</td></tr>
+      <tr><td>Чемпионат мира 2017, Хохфильцен</td><td>5 золотых медалей на одном турнире — уникальное достижение</td></tr>
+    </table>
+    <div class="cards">
+      <div class="card"><span class="big">2</span><h3>Золота Олимпиады</h3><p>Пхёнчхан-2018: спринт и гонка преследования</p></div>
+      <div class="card"><span class="big">15</span><h3>Медалей чемпионатов мира</h3><p>7 золотых, 3 серебряные, 5 бронзовых</p></div>
+      <div class="card"><span class="big">25</span><h3>Возраст на момент ухода</h3><p>Завершила карьеру в зените, на пике формы</p></div>
+    </div>
+    <p style="margin-top:40px;"><b>Почему она ушла из биатлона?</b> В прощальном сообщении Дальмайер писала, что после тяжёлого сезона больше не чувствует «стопроцентной страсти», необходимой для профессионального спорта. Это обычно означает не физическую поломку, а эмоциональное выгорание. В материалах о её уходе также упоминалось давление биатлонной системы: жёсткий контроль местонахождения и ощущение вторжения в личную жизнь.</p>
+    <p>Лаура закончила карьеру в 25 лет — в зените, когда другие только начинали. Уход из спорта оказался не поражением, а честным признанием: она не хотела оставаться там, где больше не чувствовала себя по-настоящему свободной.</p>
+  </div>
+</section>
+
+<section id="mountains">
+  <div class="wrap reveal">
+    <h2>Горы: вторая жизнь, где она стала собой</h2>
+    <div class="divider"></div>
+    <p>После ухода из биатлона Дальмайер занялась альпинизмом, стала сертифицированным горным и лыжным гидом, прошла обучение в альпийских школах Германии и Италии и продолжала подниматься на сложные вершины.</p>
+    <div class="cards">
+      <div class="card"><span class="big">6812 м</span><h3>Ама-Даблам, Непал</h3><p>Скоростное женское восхождение, ноябрь 2024 — за 12 часов 1 минуту 11 секунд</p></div>
+      <div class="card"><span class="big">7105 м</span><h3>Пик Корженевской</h3><p>Таджикистан, успешное восхождение</p></div>
+      <div class="card"><span class="big">6069 м</span><h3>Пик Лайла</h3><p>Каракорум, Пакистан — последний маршрут Лауры</p></div>
+    </div>
+    <p style="margin-top:40px;"><b>Почему именно горы?</b> Горы были для неё не случайным хобби, а давней страстью, существовавшей параллельно с биатлоном ещё с детства. В публикациях о ней подчёркивается: горы были местом спокойствия, силы и вдохновения. После ухода из спорта она естественно переключилась на альпинизм, где нашла ту же концентрацию, свободу и личный смысл.</p>
+    <p>Горы для неё были не просто увлечением — они были убежищем, в котором она возвращалась к себе, когда биатлон становился слишком шумным.</p>
+  </div>
+</section>
+
+<section id="path" style="background:#fff;">
+  <div class="wrap reveal">
+    <h2>Последний путь</h2>
+    <div class="divider"></div>
+    <ul class="timeline">
+      <li><b>Начало штурма.</b> Лаура и её напарница начали восхождение на Лайла-Пик в лёгком, быстром стиле — без тяжёлых осадных лагерей, полагаясь на опыт, акклиматизацию и прогноз погоды.</li>
+      <li><b>Маршрут.</b> Путь проходил по крутым снежно-ледовым склонам и скальным участкам, где риск камнепадов всегда высок — особенно днём и при изменении температуры.</li>
+      <li><b>28 июля 2025, около 5700 м.</b> С верхней части стены обрушился каменный поток, от которого у Лауры не было шансов уклониться. Внезапный камнепад оборвал её жизнь практически мгновенно.</li>
+      <li><b>Спасательная операция.</b> Напарница подала сигнал бедствия, но из-за нестабильного склона, вероятности повторных камнепадов, огромного перепада высоты и сложного рельефа доступ к месту трагедии был связан с неприемлемым риском для спасателей.</li>
+      <li><b>Последнее желание.</b> У Лауры было заранее выраженное и задокументированное желание: в случае смертельного несчастного случая в горах не проводить опасные спасательные операции. После оценки обстановки и консультаций с семьёй было принято решение не рисковать жизнью спасателей. Её тело осталось в горах, которые она считала своим домом.</li>
+    </ul>
+    <p>Точная хронология последних минут известна только по рассказам напарницы и косвенным данным. Корректнее говорить о фактах: она работала на техническом участке маршрута в связке с партнёршей, когда случился камнепад. Любые «цитаты последних слов» в медиа стоит воспринимать скорее как интерпретации журналистов, а не официальный документ.</p>
+  </div>
+</section>
+
+<section id="legacy">
+  <div class="wrap reveal">
+    <h2>Наследие</h2>
+    <div class="divider"></div>
+    <p class="lead">Лаура Дальмайер не ушла от спорта как такового. Она ушла от жизни, в которой больше не чувствовала свободы, и выбрала другой путь — более тихий, более личный, но не менее требовательный.</p>
+    <p>Она не пыталась удержаться за славу любой ценой. Вместо этого выбрала горы, где успех измеряется не аплодисментами, а точностью, дисциплиной и умением идти вперёд в очень сложных условиях. Ушла с вершины биатлона, когда могла бы ещё долго оставаться в центре внимания, но предпочла не жить по чужому расписанию.</p>
+    <p style="margin-top:30px;"><b>Цитаты, которые говорят о ней больше, чем новости:</b></p>
+    <div class="quote">«Горы остаются для меня местом, куда можно уйти от шума и напряжения»<span>— Лаура Дальмайер</span></div>
+    <div class="quote">«Даже во время карьеры в биатлоне горы оставались для меня убежищем»<span>— Лаура Дальмайер</span></div>
+    <p>Её история — не про потерю, а про выбор. Она показывает, что человек становится особенно цельным, когда перестаёт жить по чужим ожиданиям и начинает двигаться по своему маршруту. Лаура прожила две большие жизни: одну на биатлонной трассе, другую в горах. Обе были о силе, дисциплине и верности себе.</p>
+    <div class="gallery" style="margin-top:50px;">
+      <img src="images/p1_26.jpeg" alt="Лаура Дальмайер с медалями">
+      <img src="images/p3_44.jpeg" alt="Лаура в альпинистском снаряжении">
+      <img src="images/p5_51.jpeg" alt="Портрет Лауры Дальмайер">
+      <img src="images/p6_56.jpeg" alt="Мемориал в горах">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><b>Лаура Дальмайер</b> · 1993 — 2025</p>
+  <p>Олимпийская чемпионка · Заслуженная легенда биатлона · Горный гид</p>
+  <p style="margin-top:14px; opacity:.7;">Победа — это не обязательно блеск медалей. Победа — это когда ты выбираешь путь, который тебе ближе, чем слава.</p>
+</footer>
+
+<script>
+  // плавное появление секций при прокрутке
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
