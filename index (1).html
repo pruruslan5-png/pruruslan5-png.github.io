@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Лаура Дальмайер — двойная жизнь легенды</title>
+<style>
+  :root{
+    --bg:#0f1420; --card:#1a2233; --accent:#e8b84b; --accent2:#5aa9e6;
+    --text:#eef2f8; --muted:#9fb0c8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  header{position:fixed;top:0;left:0;right:0;background:rgba(15,20,32,.92);backdrop-filter:blur(8px);z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.4)}
+  nav{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;flex-wrap:wrap}
+  .logo{font-weight:700;color:var(--accent);font-size:1.1rem}
+  nav a{color:var(--text);text-decoration:none;margin-left:20px;font-size:.95rem;transition:color .25s}
+  nav a:hover{color:var(--accent)}
+  .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(15,20,32,.55),rgba(15,20,32,.85)),url('p0_8.jpeg') center/cover no-repeat;padding:100px 24px 40px}
+  .hero h1{font-size:clamp(2rem,5vw,3.4rem);max-width:850px;text-shadow:0 2px 20px rgba(0,0,0,.6)}
+  .hero p{margin-top:16px;font-size:1.15rem;color:var(--muted);max-width:640px;margin-left:auto;margin-right:auto}
+  .btn{display:inline-block;margin-top:32px;padding:14px 36px;background:var(--accent);color:#111;border-radius:30px;text-decoration:none;font-weight:600;transition:transform .25s,box-shadow .25s}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(232,184,75,.35)}
+  section{max-width:1000px;margin:0 auto;padding:80px 24px}
+  h2{font-size:2rem;margin-bottom:28px;color:var(--accent)}
+  h3{font-size:1.25rem;margin:24px 0 10px;color:var(--accent2)}
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.visible{opacity:1;transform:none}
+  .card{background:var(--card);border-radius:16px;padding:28px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+  .grid img{width:100%;border-radius:12px;transition:transform .3s}
+  .grid img:hover{transform:scale(1.03)}
+  table{width:100%;border-collapse:collapse;margin-top:20px;background:var(--card);border-radius:12px;overflow:hidden}
+  th,td{padding:14px 18px;text-align:left;border-bottom:1px solid rgba(255,255,255,.08)}
+  th{background:rgba(232,184,75,.15);color:var(--accent)}
+  blockquote{border-left:4px solid var(--accent);padding:12px 22px;margin:24px 0;font-style:italic;color:var(--muted);background:rgba(232,184,75,.06);border-radius:0 12px 12px 0}
+  .medals{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0}
+  .medal{flex:1;min-width:140px;text-align:center;background:var(--card);border-radius:14px;padding:22px;transition:transform .25s}
+  .medal:hover{transform:translateY(-5px)}
+  .medal .num{font-size:2.4rem;font-weight:800}
+  .gold{color:#ffd54a}.silver{color:#cfd8e3}.bronze{color:#e08b4e}
+  .medal span{display:block;font-size:.9rem;color:var(--muted)}
+  footer{text-align:center;padding:40px 24px;color:var(--muted);font-size:.9rem;border-top:1px solid rgba(255,255,255,.08)}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Лаура Дальмайер</div>
+    <div>
+      <a href="#about">О ней</a>
+      <a href="#biathlon">Биатлон</a>
+      <a href="#mountains">Горы</a>
+      <a href="#last">Последний путь</a>
+      <a href="#legacy">Наследие</a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <div>
+    <h1>Двойная жизнь легенды:<br>от биатлонной трассы до высочайших вершин</h1>
+    <p>Олимпийская чемпионка, которая ушла из спорта в зените — и нашла себя в горах.</p>
+    <a class="btn" href="#about">Узнать историю</a>
+  </div>
+</div>
+
+<section id="about" class="reveal">
+  <h2>Когда спорт уходит, а призвание остаётся</h2>
+  <div class="grid">
+    <img src="p1_26.jpeg" alt="Лаура Дальмайер с медалями">
+    <div>
+      <p>Лаура Дальмайер — имя, которое в одном человеке совмещает золотую биатлонную карьеру и смелость альпиниста. Но если вы слышите о ней только как об олимпийской чемпионке по биатлону, то видите лишь половину истории.</p>
+      <p style="margin-top:14px">Её жизнь — это постоянный переход от одного вызова к другому: от биатлонного спринта — к восхождению на вершины выше 6000 метров.</p>
+    </div>
+  </div>
+</section>
+
+<section id="biathlon" class="reveal">
+  <h2>Биатлонные награды</h2>
+  <div class="medals">
+    <div class="medal"><div class="num gold">3</div><span>медали ОИ-2018<br>(2 золота, бронза)</span></div>
+    <div class="medal"><div class="num gold">7</div><span>золото чемпионатов мира</span></div>
+    <div class="medal"><div class="num silver">3</div><span>серебро чемпионатов мира</span></div>
+    <div class="medal"><div class="num bronze">5</div><span>бронза чемпионатов мира</span></div>
+  </div>
+  <table>
+    <tr><th>Достижение</th><th>Детали</th></tr>
+    <tr><td>Олимпийские игры 2018</td><td>золото в спринте, золото в гонке преследования, бронза в индивидуальной гонке</td></tr>
+    <tr><td>Чемпионаты мира</td><td>7 золотых, 3 серебряные, 5 бронзовых медалей</td></tr>
+    <tr><td>Кубок мира 2016/17</td><td>Большой хрустальный глобус — доминирование в сезоне</td></tr>
+    <tr><td>Чемпионат мира 2017, Хохфильцен</td><td>5 золотых медалей на одном турнире — уникальное достижение</td></tr>
+  </table>
+  <h3>Почему она ушла из биатлона?</h3>
+  <p>В прощальном сообщении Дальмайер писала, что после тяжёлого сезона больше не чувствует «стопроцентной страсти», необходимой для профессионального спорта. Это было не физическое истощение, а эмоциональное выгорание. Её тяготило и постоянное давление биатлонной системы — жёсткий контроль местонахождения, ощущение вторжения в личную жизнь.</p>
+  <p>Лаура закончила карьеру в 25 лет — в зените, когда другие только начинали. Уход оказался не поражением, а честным признанием: она не хотела оставаться там, где больше не чувствовала себя свободной.</p>
+</section>
+
+<section id="mountains" class="reveal">
+  <h2>Горы: вторая жизнь, где она стала собой</h2>
+  <div class="grid">
+    <div>
+      <p>После ухода из биатлона Лаура стала сертифицированным горным и лыжным гидом, прошла обучение в альпийских школах Германии и Италии и продолжала подниматься на сложные вершины.</p>
+      <h3>Вершины и достижения</h3>
+      <p><b>Ама-Даблам</b> (6812 м, Непал) — рекордное по скорости женское восхождение в ноябре 2024 года: за 12 часов 1 минуту 11 секунд.</p>
+      <p><b>Корженевская</b> (7105 м, Таджикистан) — успешное восхождение.</p>
+      <p><b>Пик Лайла</b> (6069 м, Каракорум, Пакистан) — вершина, где 28 июля 2025 года она трагически погибла при камнепаде.</p>
+    </div>
+    <img src="b0_20.jpeg" alt="Альпинистка на снежном пике">
+  </div>
+  <p style="margin-top:20px">Горы были для неё не случайным хобби, а давней страстью с детства — местом спокойствия, силы и вдохновения. После биатлона она естественно переключилась на альпинизм, где нашла ту же концентрацию, свободу и личный смысл. Горы стали не бегством, а продолжением её характера.</p>
+</section>
+
+<section id="last" class="reveal">
+  <h2>Последний путь</h2>
+  <div class="grid">
+    <img src="p3_44.jpeg" alt="Силуэт лыжника на закате">
+    <div>
+      <h3>Как проходило восхождение</h3>
+      <p>Лаура и её напарница начали штурм Лайла-Пик в лёгком, быстром стиле — без тяжёлых осадных лагерей, полагаясь на опыт, акклиматизацию и прогноз погоды. Маршрут проходил по крутым снежно-ледовым склонам и скальным участкам, где риск камнепадов всегда высок.</p>
+      <p style="margin-top:12px">Примерно на высоте 5700 метров с верхней части стены обрушился каменный поток — от него не было шансов уклониться.</p>
+    </div>
+  </div>
+  <h3>Почему не удалось эвакуировать</h3>
+  <p>Напарница подала сигнал бедствия, но доступ к месту трагедии был связан с огромным риском: нестабильный склон, вероятность повторных камнепадов, большой перепад высоты. У Лауры было заранее выраженное и задокументированное желание: в случае смертельного несчастного случая в горах не проводить опасные спасательные операции. После оценки обстановки и консультаций с семьёй решение об эвакуации любой ценой не принималось.</p>
+</section>
+
+<section id="legacy" class="reveal">
+  <h2>Наследие</h2>
+  <p>Лаура Дальмайер не ушла от спорта как такового. Она ушла от жизни, в которой больше не чувствовала свободы, и выбрала более тихий, более личный — но не менее требовательный путь. Она не пыталась удержаться за славой любой ценой: вместо этого выбрала горы, где успех измеряется не аплодисментами, а точностью, дисциплиной и умением идти вперёд в очень сложных условиях.</p>
+  <h3>Цитаты</h3>
+  <blockquote>«Горы остаются для меня местом, куда можно уйти от шума и напряжения»</blockquote>
+  <blockquote>«Никто не должен рисковать своей жизнью ради её спасения»</blockquote>
+  <blockquote>«Даже во время карьеры в биатлоне горы оставались для меня убежищем»</blockquote>
+  <div class="grid" style="margin-top:32px">
+    <img src="p4_48.jpeg" alt="Портрет Лауры Дальмайер">
+    <img src="p6_56.jpeg" alt="Мемориальный камень в горах">
+  </div>
+  <p style="margin-top:28px">Её история — не про потерю, а про выбор. Лаура Дальмайер прожила две большие жизни: одну на биатлонной трассе, другую в горах. Обе были о силе, дисциплине и верности себе.</p>
+</section>
+
+<footer>
+  Страница-посвящение Лауре Дальмайер · 1993–2025
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
